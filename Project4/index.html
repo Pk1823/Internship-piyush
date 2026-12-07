@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkyPulse — Live Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="dashboard-header">
+      <h1>Live Weather Dashboard</h1>
+      <p class="subtitle">Current conditions and 5-day forecast powered by Open-Meteo</p>
+    </header>
+
+    <form id="search-form" class="search-form" novalidate>
+      <label for="city-input" class="visually-hidden">City name</label>
+      <input
+        type="text"
+        id="city-input"
+        placeholder="Enter a city (e.g., Prayagraj, Pune, Tokyo)"
+        autocomplete="off"
+      />
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <p id="status-message" class="status-message" role="status" aria-live="polite"></p>
+
+    <section id="current-weather" class="current-card hidden" aria-label="Current weather">
+      <div class="current-main">
+        <div>
+          <h2 id="current-location" class="location-title"></h2>
+          <p id="current-condition" class="condition-label"></p>
+        </div>
+        <div id="current-temp" class="current-temp"></div>
+      </div>
+    </section>
+
+    <section id="forecast-section" class="forecast-section hidden" aria-label="Five-day forecast">
+      <h2 class="section-heading">5-Day Forecast</h2>
+      <div id="forecast-grid" class="forecast-grid"></div>
+    </section>
+  </main>
+</body>
+</html>

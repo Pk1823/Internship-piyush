@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CloudPulse Plans — Responsive Pricing Cards</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <section class="pricing-section" aria-labelledby="pricing-heading">
+    <div class="pricing-header">
+      <p class="eyebrow">Flexible Pricing</p>
+      <h2 id="pricing-heading">Simple plans that grow with your workflow</h2>
+      <p class="subtitle">
+        Switch between monthly and annual billing to save 20% on every plan.
+      </p>
+
+      <div class="billing-toggle" role="group" aria-label="Billing frequency">
+        <button
+          type="button"
+          id="btn-monthly"
+          class="toggle-btn active"
+          aria-pressed="true"
+        >
+          Monthly
+        </button>
+        <button
+          type="button"
+          id="btn-yearly"
+          class="toggle-btn"
+          aria-pressed="false"
+        >
+          Yearly <span class="save-pill">Save 20%</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="pricing-grid">
+      <!-- Plan 1: Starter -->
+      <article class="pricing-card" data-plan="starter">
+        <div class="card-top">
+          <h3 class="plan-name">Starter</h3>
+          <p class="plan-desc">Great for solo builders testing ideas and small side projects.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="15" data-yearly="144">15</span>
+            <span class="unit">per month</span>
+          </div>
+        </div>
+
+        <ul class="feature-list">
+          <li>Up to 5 active workspaces</li>
+          <li>25 GB cloud storage</li>
+          <li>Daily automated snapshots</li>
+          <li>Standard webhook integrations</li>
+          <li>Community forum support</li>
+        </ul>
+
+        <a href="#choose-starter" class="cta-btn">Start with Starter</a>
+      </article>
+
+      <!-- Plan 2: Pro (Popular) -->
+      <article class="pricing-card popular" data-plan="pro">
+        <div class="ribbon" aria-label="Most Popular Plan">Most Popular</div>
+        <div class="card-top">
+          <h3 class="plan-name">Pro</h3>
+          <p class="plan-desc">Built for growing creators and teams shipping production apps.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="39" data-yearly="374">39</span>
+            <span class="unit">per month</span>
+          </div>
+        </div>
+
+        <ul class="feature-list">
+          <li>Unlimited active workspaces</li>
+          <li>250 GB high-speed storage</li>
+          <li>Real-time version history</li>
+          <li>Custom domains &amp; SSL routing</li>
+          <li>Priority email &amp; chat support</li>
+        </ul>
+
+        <a href="#choose-pro" class="cta-btn cta-btn--primary">Upgrade to Pro</a>
+      </article>
+
+      <!-- Plan 3: Team -->
+      <article class="pricing-card" data-plan="team">
+        <div class="card-top">
+          <h3 class="plan-name">Team</h3>
+          <p class="plan-desc">Designed for multi-member organizations needing governance and scale.</p>
+          <div class="price-box">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="79" data-yearly="758">79</span>
+            <span class="unit">per month</span>
+          </div>
+        </div>
+
+        <ul class="feature-list">
+          <li>Everything in Pro across your org</li>
+          <li>1 TB shared team storage</li>
+          <li>Role-based access &amp; audit logs</li>
+          <li>SSO &amp; dedicated API rate limits</li>
+          <li>24/7 dedicated account engineer</li>
+        </ul>
+
+        <a href="#choose-team" class="cta-btn">Choose Team Plan</a>
+      </article>
+    </div>
+  </section>
+</body>
+</html>
