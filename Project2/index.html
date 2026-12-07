@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow — LocalStorage To-Do App</title>
+  <link rel="stylesheet" href="Style.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="app-container">
+    <header class="app-header">
+      <h1>TaskFlow For Piyush Kushwaha</h1>
+      <p class="subtitle">Stay organized. Saved automatically in your browser.</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="task-form" class="task-form" autocomplete="off">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="What needs to be done?"
+        aria-label="New task description"
+        required
+      />
+      <button type="submit" id="add-btn">Add Task</button>
+    </form>
+
+    <!-- Filter Controls -->
+    <div class="controls-bar">
+      <div class="filters" role="group" aria-label="Filter tasks">
+        <button type="button" class="filter-btn active" data-filter="all">All</button>
+        <button type="button" class="filter-btn" data-filter="active">Active</button>
+        <button type="button" class="filter-btn" data-filter="done">Done</button>
+      </div>
+      <button type="button" id="clear-completed" class="clear-btn">Clear Completed</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="task-list" class="task-list" aria-live="polite"></ul>
+
+    <!-- Footer Counter -->
+    <footer class="app-footer">
+      <p id="task-counter">0 tasks left</p>
+    </footer>
+  </main>
+</body>
+</html>
