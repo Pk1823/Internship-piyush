@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Campus Essentials Store</h1>
+      <p class="subtitle">Mini E-Commerce App • Dynamic JS Catalogue &amp; Cart</p>
+    </div>
+    <p id="cart-count" class="cart-pill">Items in cart: 0</p>
+  </header>
+
+  <main class="layout">
+    <section aria-label="Product Catalogue">
+      <div class="section-header">
+        <h2>Catalogue</h2>
+        <span class="hint">Prices in INR (₹) • Free delivery above ₹499</span>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+
+    <aside class="cart-panel" aria-label="Shopping Cart">
+      <h2>Your Cart</h2>
+      <div id="cart-container"></div>
+      <button id="checkout-btn" class="btn btn-primary full-width" type="button" disabled>
+        Preview Demo Checkout
+      </button>
+    </aside>
+  </main>
+
+  <dialog id="checkout-dialog" class="checkout-dialog">
+    <h3>Order Summary (Demonstration Only)</h3>
+    <p class="demo-banner">
+      <strong>Demo Notice:</strong> This is a practice preview only. No real order is placed and no payment or card details are collected.
+    </p>
+    <div id="checkout-summary"></div>
+    <form method="dialog" class="dialog-actions">
+      <button type="submit" class="btn btn-dark">Close Preview</button>
+    </form>
+  </dialog>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
